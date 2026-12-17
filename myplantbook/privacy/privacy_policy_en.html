@@ -1,0 +1,307 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Privacy Policy - MyPlantBook</title>
+  <link rel="stylesheet" href="mpb-pages.css">
+</head>
+<body>
+    <main class="container">
+<header class="page-header">
+  <img src="mpb-app-icon.png" width="70" height="70" alt="">
+  <div>
+    <div class="brand">MyPlantBook</div>
+    <h1>Privacy Policy</h1>
+  </div>
+</header>
+<nav class="lang-switch" aria-label="Policy languages">
+<a href="privacy_policy_en.html" lang="en" hreflang="en" aria-current="page">English</a>
+<a href="privacy_policy.html" lang="zh-Hans" hreflang="zh-Hans">简体中文</a>
+<a href="privacy_policy_zh_hant.html" lang="zh-Hant" hreflang="zh-Hant">繁體中文</a>
+</nav>
+<article class="policy">
+        <p class="effective-date">Effective Date: October 19, 2026</p>
+
+        <h2>1. Developer Information</h2>
+        <ul>
+            <li><strong>App Name</strong>: MyPlantBook</li>
+            <li><strong>Developer</strong>: Individual Developer</li>
+            <li><strong>Contact Email</strong>: support@whoaha-studio.com</li>
+        </ul>
+
+        <h2>2. Data We Collect</h2>
+
+        <h3>2.1 Data You Provide</h3>
+        <div class="table-scroll"><table>
+            <tr>
+                <th>Data Type</th>
+                <th>Purpose</th>
+                <th>Storage Location</th>
+            </tr>
+            <tr>
+                <td><strong>Plant Photos</strong></td>
+                <td>Plant identification, journal display, collection history, and cloud sync</td>
+                <td>Uploaded to our backend server and stored on Qiniu Cloud as compressed images; during identification, images are forwarded to Pl@ntNet for plant identification according to Pl@ntNet's privacy policy</td>
+            </tr>
+            <tr>
+                <td><strong>Location Data</strong></td>
+                <td>1. Record photo location for map display<br>2. Use current location to recenter the Trail map</td>
+                <td>Photo location: Associated with identification records when available<br>Current location for map recentering: <strong>Used only on-device in real time and not stored as a trail path</strong></td>
+            </tr>
+            <tr>
+                <td><strong>User Identifier</strong></td>
+                <td>Supabase-generated UUID for data association</td>
+                <td>Supabase authentication system and application databases</td>
+            </tr>
+            <tr>
+                <td><strong>Email Address</strong></td>
+                <td>Identity verification and account recovery for email login</td>
+                <td>Supabase authentication system (if registered via email)</td>
+            </tr>
+        </table></div>
+
+        <h3>2.2 Technical Data Automatically Collected</h3>
+        <ul>
+            <li><strong>Operations Logs</strong>: Our backend servers (Google Cloud Run) automatically record request logs for application stability monitoring, error troubleshooting, and operational maintenance. We do not intentionally include plant photo content or precise location data in application logs.</li>
+            <li><strong>Crash and Error Diagnostics (Firebase Crashlytics)</strong>: To monitor app stability and troubleshoot crashes and functional errors, Firebase Crashlytics automatically collects crash stack traces, non-fatal errors, app version, device model, operating system information, event timestamps, relevant app state, Crashlytics Installation UUIDs, Firebase installation IDs, session IDs, and diagnostic events, logs, and key-value data recorded through our controlled reporting template. We do not intentionally attach account user IDs, email addresses, plant photo content, precise location, access tokens, or user input to our custom Crashlytics reports. This data is used only for stability monitoring and troubleshooting, not for advertising tracking, targeted advertising, or user profiling. Google Analytics is not enabled in this app.</li>
+            <li><strong>No advertising identifiers</strong></li>
+            <li><strong>No third-party analytics tools</strong></li>
+        </ul>
+
+        <h2>3. Data Storage and Processing</h2>
+
+        <h3>3.1 Server Locations</h3>
+        <div class="table-scroll"><table>
+            <tr>
+                <th>Service</th>
+                <th>Location</th>
+            </tr>
+            <tr>
+                <td>Application Server</td>
+                <td>Google Cloud Platform — asia-east2 region (Hong Kong SAR, China)</td>
+            </tr>
+            <tr>
+                <td>Crash and Error Diagnostics</td>
+                <td>Infrastructure operated by Google Firebase; data may be processed in regions where Google and its service providers operate</td>
+            </tr>
+            <tr>
+                <td>Authentication & Database</td>
+                <td>Supabase-operated infrastructure, which may process data in regions where Supabase operates</td>
+            </tr>
+            <tr>
+                <td>Plant Identification Database</td>
+                <td>NeonDB-operated infrastructure, which may process data in regions where NeonDB operates</td>
+            </tr>
+            <tr>
+                <td>Image Storage</td>
+                <td>Qiniu Cloud-operated infrastructure</td>
+            </tr>
+            <tr>
+                <td>Plant Identification Processing</td>
+                <td>Pl@ntNet servers</td>
+            </tr>
+        </table></div>
+
+        <h3>3.2 International Data Transfers</h3>
+        <p>Your data may be transferred to, stored in, or processed in jurisdictions outside your country or region, including:</p>
+        <ul>
+            <li><strong>Google Cloud asia-east2 region (Hong Kong SAR)</strong>: Main application server</li>
+            <li><strong>Regions operated by third-party service providers</strong>: Supabase, NeonDB, Qiniu Cloud, Pl@ntNet, Mapbox, BigDataCloud, Wikipedia, and Apple services may process data in regions where they operate</li>
+            <li><strong>Regions where Google Firebase operates</strong>: Crash and error diagnostic data may be processed by Google Firebase and its service providers in regions where they operate</li>
+        </ul>
+        <p>Data protection laws may differ between countries and regions. We protect your data in accordance with applicable data protection laws using HTTPS/TLS encryption and reasonable technical and organizational safeguards. Where required by applicable law, we will obtain consent before an international transfer or rely on another lawful transfer mechanism.</p>
+
+        <h3>3.3 Data Retention</h3>
+        <div class="table-scroll"><table>
+            <tr>
+                <th>Data Type</th>
+                <th>Retention Policy</th>
+            </tr>
+            <tr>
+                <td>Plant Photos</td>
+                <td>Retained after identification for displaying user history, journals, collection, and cloud sync</td>
+            </tr>
+            <tr>
+                <td>Identification Results</td>
+                <td>Retained and associated with photos and plant journal records</td>
+            </tr>
+            <tr>
+                <td>Location Data</td>
+                <td>Photo location: Retained and associated with identification records when available<br>Current location for map recentering: <strong>Used only on-device in real time and not stored as a trail path</strong></td>
+            </tr>
+            <tr>
+                <td>Account Information</td>
+                <td>Retained while account is active</td>
+            </tr>
+            <tr>
+                <td>Operations Logs</td>
+                <td>Retained only as long as needed for stability monitoring, troubleshooting, security, and operational maintenance</td>
+            </tr>
+            <tr>
+                <td>Crashlytics Crash and Diagnostic Data</td>
+                <td>Firebase Crashlytics retains crash stack traces, related diagnostic data, and associated identifiers for 90 days before beginning removal from live and backup systems</td>
+            </tr>
+        </table></div>
+
+        <h2>4. Account Deletion and Data Rights</h2>
+
+        <h3>4.1 Your Rights</h3>
+        <ul>
+            <li><strong>Right to Access</strong>: View your plant records in the app</li>
+            <li><strong>Right to Deletion</strong>: Delete your account and associated data</li>
+            <li><strong>Right to Export</strong>: You may contact us to request access to or export of your data. Local cached data may also be included in your device backup depending on your iOS settings.</li>
+        </ul>
+
+        <h3>4.2 Account Deletion Process</h3>
+        <p>Initiate deletion from the [Account Management] page:</p>
+        <ol>
+            <li>Three-layer confirmation to prevent accidental deletion</li>
+            <li>Secondary identity verification (password or Apple ID verification, depending on login method)</li>
+            <li>Soft deletion or disassociation of application data</li>
+            <li>Supabase user identity deletion</li>
+            <li>Audit log records the deletion operation (for security auditing)</li>
+            <li>Local data cleanup</li>
+        </ol>
+        <p><strong>Note</strong>: After deletion, your identification records will be disassociated from your identity or removed according to the deletion process. Local data is also cleaned to ensure consistent deletion across cloud and local storage.</p>
+
+        <h2>5. Third-Party Services</h2>
+        <p>We use the following third-party services:</p>
+        <div class="table-scroll"><table>
+            <tr>
+                <th>Service</th>
+                <th>Purpose</th>
+                <th>Privacy Policy</th>
+            </tr>
+            <tr>
+                <td><strong>Pl@ntNet</strong></td>
+                <td>Plant identification and reference images</td>
+                <td><a href="https://plantnet.org/en/privacy/" target="_blank">https://plantnet.org/en/privacy/</a></td>
+            </tr>
+            <tr>
+                <td><strong>Wikipedia</strong></td>
+                <td>Plant knowledge information (names, descriptions, etc.)</td>
+                <td><a href="https://foundation.wikimedia.org/wiki/Policy:Privacy_policy" target="_blank">https://foundation.wikimedia.org/wiki/Policy:Privacy_policy</a></td>
+            </tr>
+            <tr>
+                <td><strong>Mapbox Maps</strong></td>
+                <td>Map display and location marking</td>
+                <td><a href="https://www.mapbox.com/legal/privacy" target="_blank">https://www.mapbox.com/legal/privacy</a></td>
+            </tr>
+            <tr>
+                <td><strong>BigDataCloud</strong></td>
+                <td>Fallback reverse geocoding for location display</td>
+                <td><a href="https://www.bigdatacloud.com/privacy" target="_blank">https://www.bigdatacloud.com/privacy</a></td>
+            </tr>
+            <tr>
+                <td><strong>Firebase Crashlytics</strong></td>
+                <td>Crash, non-fatal error, and app stability diagnostics</td>
+                <td><a href="https://firebase.google.com/support/privacy" target="_blank">https://firebase.google.com/support/privacy</a></td>
+            </tr>
+            <tr>
+                <td><strong>Supabase</strong></td>
+                <td>User authentication and account management</td>
+                <td><a href="https://supabase.com/privacy" target="_blank">https://supabase.com/privacy</a></td>
+            </tr>
+            <tr>
+                <td><strong>Qiniu Cloud</strong></td>
+                <td>Image storage for plant records</td>
+                <td><a href="https://www.qiniu.com/privacy" target="_blank">https://www.qiniu.com/privacy</a></td>
+            </tr>
+            <tr>
+                <td><strong>Sign in with Apple</strong></td>
+                <td>User login authentication</td>
+                <td><a href="https://www.apple.com/legal/privacy/" target="_blank">https://www.apple.com/legal/privacy/</a></td>
+            </tr>
+            <tr>
+                <td><strong>Apple App Store</strong></td>
+                <td>In-app purchase (subscription) processing</td>
+                <td><a href="https://www.apple.com/legal/privacy/" target="_blank">https://www.apple.com/legal/privacy/</a></td>
+            </tr>
+        </table></div>
+
+        <div class="highlight">
+            <strong>About Image Data Sources</strong>: Reference images displayed in the app may be sourced from the Pl@ntNet community, subject to Creative Commons and other open-source license agreements. These images are <strong>displayed in-app only</strong> and are not redistributed for commercial purposes. We provide source attribution and licensing information within the app when available.
+        </div>
+
+        <p><strong>Third-Party Identification Service</strong>: During plant identification, your selected image may be sent to Pl@ntNet for processing. Pl@ntNet processes such data according to its own privacy policy.</p>
+
+        <p><strong>Third-Party Service Usage Principles</strong>: We do not use any third-party services for user tracking, advertising targeting, or user profiling. All third-party services are used solely to implement the core functionality of the app.</p>
+
+        <h2>6. User Rights and Permission Control</h2>
+
+        <h3>6.1 All Permissions Are Optional</h3>
+        <p>All system permissions are <strong>optional</strong>. You can choose to allow or deny at first use, and can change them anytime in iOS Settings:</p>
+        <div class="table-scroll"><table>
+            <tr>
+                <th>Permission</th>
+                <th>If Denied</th>
+                <th>Alternative</th>
+            </tr>
+            <tr>
+                <td><strong>Camera</strong></td>
+                <td>Cannot take photos for identification</td>
+                <td>Select existing photos from library</td>
+            </tr>
+            <tr>
+                <td><strong>Photo Library</strong></td>
+                <td>Cannot select existing photos</td>
+                <td>Use camera to take photos</td>
+            </tr>
+            <tr>
+                <td><strong>Location (Photos)</strong></td>
+                <td>Photos may not include location information</td>
+                <td>Normal identification, no map marker for photos without location</td>
+            </tr>
+            <tr>
+                <td><strong>Location (Trail)</strong></td>
+                <td>Cannot recenter the map to your current location</td>
+                <td>Trail map and existing plant markers remain available</td>
+            </tr>
+        </table></div>
+
+        <h3>6.2 Change Permissions Anytime</h3>
+        <p><strong>Settings Path</strong>: iOS Settings → MyPlantBook → Permissions</p>
+        <p>You can enable or disable any permission at any time without affecting saved data. Some features also require an active network connection to upload photos, identify plants, sync cloud data, or load maps.</p>
+
+        <h2>7. In-App Purchases</h2>
+        <p>This app offers in-app subscription services, processed by <strong>Apple App Store</strong>. We do not directly collect, store, or process your payment information (such as credit card numbers or billing addresses). All subscription management, payment processing, and refund matters are handled by Apple.</p>
+        <p>You can view, modify, or cancel your subscriptions at: iOS Settings → Apple ID → Subscriptions.</p>
+
+        <h2>8. Data Security</h2>
+        <ul>
+            <li>All data transmission uses HTTPS/TLS encryption</li>
+            <li>User passwords are handled by Supabase authentication services</li>
+            <li>Backend APIs use JWT authentication</li>
+            <li>Sensitive operations (e.g., account deletion) require secondary identity verification</li>
+        </ul>
+
+        <h2>9. Children's Privacy</h2>
+        <p>This app is not intended for children under 13. We do not knowingly collect personal information from children.</p>
+
+        <h2>10. Policy Updates</h2>
+        <p>We may update this Privacy Policy. Significant changes will be notified through in-app notifications, email, or an updated policy page.</p>
+
+        <h2>11. Contact Us</h2>
+        <p>If you have any questions about this Privacy Policy, or wish to exercise your data rights, please contact us:</p>
+        <ul>
+            <li><strong>Email</strong>: support@whoaha-studio.com</li>
+        </ul>
+
+        <h2>12. Permissions</h2>
+        <p>The app may request the following system permissions:</p>
+        <ul>
+            <li><strong>Camera</strong>: Take plant photos for identification</li>
+            <li><strong>Photo Library</strong>: Select existing photos for identification</li>
+            <li><strong>Location</strong>: Record photo location when available and recenter the Trail map to your current location (optional, can be disabled in system settings)</li>
+        </ul>
+
+        <footer>
+            <p>This Privacy Policy applies to the iOS app "MyPlantBook"</p>
+            <p>Last Updated: October 19, 2026</p>
+            <p><a href="support-info.html?lang=en">Support</a></p>
+        </footer>
+    </article>
+    </main>
+</body>
+</html>

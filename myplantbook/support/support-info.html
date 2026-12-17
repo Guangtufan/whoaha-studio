@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>MyPlantBook Support</title>
+  <link rel="stylesheet" href="mpb-pages.css">
+</head>
+
+<body>
+  <main class="container">
+<header class="page-header">
+  <img src="mpb-app-icon.png" width="70" height="70" alt="">
+  <div>
+    <div class="brand">MyPlantBook</div>
+    <h1 id="page-title">Support</h1>
+  </div>
+</header>
+
+    <nav class="lang-switch" aria-label="Language">
+      <button id="btn-en" onclick="setLang('en')">English</button>
+      <button id="btn-zh" onclick="setLang('zh')">简体中文</button>
+      <button id="btn-zh-hant" onclick="setLang('zh-hant')">繁体中文</button>
+    </nav>
+
+    <!-- English -->
+    <article id="content-en" class="support-cardset" lang="en">
+      <div class="subtitle">Plant my story</div>
+
+      <div class="card">
+        <h2>About</h2>
+        <div class="value">
+          MyPlantBook is your personal nature journal. Take a photo of any plant to discover its name, family, and story. Save it to your collection and build a living map of your journey through the natural world.
+        </div>
+      </div>
+
+      <div class="card">
+        <h2>Contact</h2>
+        <div class="value">
+          Email: <a class="contact-link" href="mailto:support@whoaha-studio.com">support@whoaha-studio.com</a>
+        </div>
+      </div>
+
+      <div class="card">
+        <h2>Response Time</h2>
+        <div class="value">
+          We'll get back to you as soon as possible.
+        </div>
+      </div>
+
+      <div class="card">
+        <h2>Privacy Policy</h2>
+        <div class="value">
+          <a href="privacy_policy_en.html">View Privacy Policy</a>
+        </div>
+      </div>
+
+      <footer>
+        © 2026 · MyPlantBook
+      </footer>
+    </article>
+
+    <!-- Chinese -->
+    <article id="content-zh" class="support-cardset hidden" lang="zh-Hans">
+      <div class="subtitle">Plant my story</div>
+
+      <div class="card">
+        <h2>关于</h2>
+        <div class="value">
+          MyPlantBook 是你的随身植物手账。<br><br>
+          随时拍下遇到的植物，即刻记录名字、科属和习性。收藏每一份绿意，在地图上标记每一次发现，慢慢拼出属于你的自然生活足迹。
+        </div>
+      </div>
+
+      <div class="card">
+        <h2>联系方式</h2>
+        <div class="value">
+          邮箱：<a class="contact-link" href="mailto:support@whoaha-studio.com">support@whoaha-studio.com</a>
+        </div>
+      </div>
+
+      <div class="card">
+        <h2>回复时间</h2>
+        <div class="value">
+          我们会尽快回复您。
+        </div>
+      </div>
+
+      <div class="card">
+        <h2>隐私政策</h2>
+        <div class="value">
+          <a href="privacy_policy.html">查看隐私政策</a>
+        </div>
+      </div>
+
+      <footer>
+        © 2026 · MyPlantBook
+      </footer>
+    </article>
+
+    <!-- Traditional Chinese -->
+    <article id="content-zh-hant" class="support-cardset hidden" lang="zh-Hant">
+      <div class="subtitle">Plant my story</div>
+
+      <div class="card">
+        <h2>關於</h2>
+        <div class="value">
+          MyPlantBook 是你的隨身植物手帳。<br><br>
+          隨時拍下遇見的植物，立即記錄名稱、科屬和特性。收藏每一份綠意，在地圖上標記每一次發現，慢慢拼出屬於你的自然生活足跡。
+        </div>
+      </div>
+
+      <div class="card">
+        <h2>聯絡方式</h2>
+        <div class="value">
+          電子郵件：<a class="contact-link" href="mailto:support@whoaha-studio.com">support@whoaha-studio.com</a>
+        </div>
+      </div>
+
+      <div class="card">
+        <h2>回覆時間</h2>
+        <div class="value">
+          我們會盡快回覆。
+        </div>
+      </div>
+
+      <div class="card">
+        <h2>隱私政策</h2>
+        <div class="value">
+          <a href="privacy_policy_zh_hant.html">查看隱私政策</a>
+        </div>
+      </div>
+
+      <footer>
+        © 2026 · MyPlantBook
+      </footer>
+    </article>
+
+  </main>
+
+  <script>
+    function setLang(lang) {
+      if (!['en', 'zh', 'zh-hant'].includes(lang)) lang = 'en';
+      const en = document.getElementById('content-en');
+      const zh = document.getElementById('content-zh');
+      const zhHant = document.getElementById('content-zh-hant');
+      const btnEn = document.getElementById('btn-en');
+      const btnZh = document.getElementById('btn-zh');
+      const btnZhHant = document.getElementById('btn-zh-hant');
+
+      en.classList.toggle('hidden', lang !== 'en');
+      zh.classList.toggle('hidden', lang !== 'zh');
+      zhHant.classList.toggle('hidden', lang !== 'zh-hant');
+      btnEn.classList.toggle('active', lang === 'en');
+      btnZh.classList.toggle('active', lang === 'zh');
+      btnZhHant.classList.toggle('active', lang === 'zh-hant');
+      document.getElementById('page-title').textContent = {en: 'Support', zh: '帮助与支持', 'zh-hant': '支援服務'}[lang];
+      document.querySelector('.lang-switch').setAttribute('aria-label', {en: 'Language', zh: '语言', 'zh-hant': '語言'}[lang]);
+      document.title = lang === 'zh-hant'
+        ? 'MyPlantBook 支援服務'
+        : (lang === 'zh' ? 'MyPlantBook 帮助与支持' : 'MyPlantBook Support');
+      document.documentElement.lang = lang === 'zh-hant' ? 'zh-Hant' : (lang === 'zh' ? 'zh-Hans' : 'en');
+      btnEn.setAttribute('aria-pressed', String(lang === 'en'));
+      btnZh.setAttribute('aria-pressed', String(lang === 'zh'));
+      btnZhHant.setAttribute('aria-pressed', String(lang === 'zh-hant'));
+      try { localStorage.setItem('myplantbook-lang', lang); } catch (_) { /* Storage may be unavailable. */ }
+    }
+
+    (function init() {
+      const requested = new URLSearchParams(location.search).get('lang');
+      if (['en', 'zh', 'zh-hant'].includes(requested)) {
+        setLang(requested);
+        return;
+      }
+      let saved = null;
+      try { saved = localStorage.getItem('myplantbook-lang'); } catch (_) { /* Use the default language. */ }
+      setLang(saved || 'en');
+    })();
+  </script>
+</body>
+</html>

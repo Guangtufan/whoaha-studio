@@ -1,0 +1,307 @@
+<!DOCTYPE html>
+<html lang="zh-Hans">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>隐私政策 - MyPlantBook</title>
+  <link rel="stylesheet" href="mpb-pages.css">
+</head>
+<body>
+    <main class="container">
+<header class="page-header">
+  <img src="mpb-app-icon.png" width="70" height="70" alt="">
+  <div>
+    <div class="brand">MyPlantBook</div>
+    <h1>隐私政策</h1>
+  </div>
+</header>
+<nav class="lang-switch" aria-label="政策语言">
+<a href="privacy_policy_en.html" lang="en" hreflang="en">English</a>
+<a href="privacy_policy.html" lang="zh-Hans" hreflang="zh-Hans" aria-current="page">简体中文</a>
+<a href="privacy_policy_zh_hant.html" lang="zh-Hant" hreflang="zh-Hant">繁體中文</a>
+</nav>
+<article class="policy">
+        <p class="effective-date">生效日期: 2026年10月19日</p>
+
+        <h2>1. 开发者信息</h2>
+        <ul>
+            <li><strong>应用名称</strong>: MyPlantBook</li>
+            <li><strong>开发者</strong>: 个人开发者</li>
+            <li><strong>联系邮箱</strong>: support@whoaha-studio.com</li>
+        </ul>
+
+        <h2>2. 我们收集的数据</h2>
+
+        <h3>2.1 您主动提供的数据</h3>
+        <div class="table-scroll"><table>
+            <tr>
+                <th>数据类型</th>
+                <th>用途</th>
+                <th>存储位置</th>
+            </tr>
+            <tr>
+                <td><strong>植物照片</strong></td>
+                <td>植物识别、植物记录展示、收藏历史和云端同步</td>
+                <td>上传至后端服务器处理后，以压缩图片形式存储于七牛云；识别过程中图片会转发至 Pl@ntNet，用于按照 Pl@ntNet 隐私政策进行植物识别处理</td>
+            </tr>
+            <tr>
+                <td><strong>地理位置</strong></td>
+                <td>1. 记录照片拍摄位置，用于地图标记<br>2. 使用当前位置将 Trail 地图重新居中</td>
+                <td>照片位置：在可用时与识别记录关联存储<br>地图重新居中的当前位置：<strong>仅在设备端实时使用，不作为路径记录存储</strong></td>
+            </tr>
+            <tr>
+                <td><strong>用户标识</strong></td>
+                <td>Supabase 生成的唯一用户 ID（UUID），用于数据关联</td>
+                <td>Supabase 认证系统及应用数据库</td>
+            </tr>
+            <tr>
+                <td><strong>电子邮箱</strong></td>
+                <td>邮箱登录方式的身份识别及账户恢复</td>
+                <td>Supabase 认证系统（如使用邮箱注册）</td>
+            </tr>
+        </table></div>
+
+        <h3>2.2 自动收集的技术数据</h3>
+        <ul>
+            <li><strong>运维日志</strong>: 我们的后端服务器（Google Cloud Run）会自动记录请求日志，用于应用稳定性监控、错误排查及功能运维。我们不会主动将植物照片内容或精确地理位置写入应用日志。</li>
+            <li><strong>崩溃与异常诊断（Firebase Crashlytics）</strong>：为监控 App 稳定性并排查崩溃和功能异常，Firebase Crashlytics 会自动收集崩溃堆栈、非致命异常、App 版本、设备型号、操作系统信息、事件时间、相关 App 状态、Crashlytics 安装 UUID、Firebase 安装 ID、会话 ID，以及我们通过受控模板记录的诊断事件、日志和键值。我们不会通过自定义 Crashlytics 上报内容主动附加账户用户 ID、电子邮箱、植物照片内容、精确地理位置、访问令牌或用户输入。相关数据仅用于稳定性监控和错误排查，不用于广告追踪、广告定向或用户画像；本 App 未启用 Google Analytics。</li>
+            <li><strong>无广告追踪标识符</strong></li>
+            <li><strong>无第三方 Analytics 工具</strong></li>
+        </ul>
+
+        <h2>3. 数据存储与处理</h2>
+
+        <h3>3.1 服务器位置</h3>
+        <div class="table-scroll"><table>
+            <tr>
+                <th>服务</th>
+                <th>位置</th>
+            </tr>
+            <tr>
+                <td>应用服务器</td>
+                <td>Google Cloud Platform — asia-east2 区域（中国香港特别行政区）</td>
+            </tr>
+            <tr>
+                <td>崩溃与异常诊断</td>
+                <td>Google Firebase 运营的基础设施，数据可能在 Google 及其服务提供商运营的地区处理</td>
+            </tr>
+            <tr>
+                <td>用户认证与数据库</td>
+                <td>Supabase 运营的基础设施，数据可能在 Supabase 提供服务的地区处理</td>
+            </tr>
+            <tr>
+                <td>植物识别数据库</td>
+                <td>NeonDB 运营的基础设施，数据可能在 NeonDB 提供服务的地区处理</td>
+            </tr>
+            <tr>
+                <td>图片存储</td>
+                <td>七牛云运营的基础设施</td>
+            </tr>
+            <tr>
+                <td>植物识别处理</td>
+                <td>Pl@ntNet 服务器</td>
+            </tr>
+        </table></div>
+
+        <h3>3.2 跨境数据传输</h3>
+        <p>您的数据可能会被传输至、存储于或处理于您所在国家或地区以外的司法管辖区，包括：</p>
+        <ul>
+            <li><strong>Google Cloud asia-east2 区域（香港特别行政区）</strong>：应用主服务器</li>
+            <li><strong>第三方服务提供商运营地区</strong>：Supabase、NeonDB、七牛云、Pl@ntNet、Mapbox、BigDataCloud、Wikipedia 和 Apple 服务可能在其运营地区处理数据</li>
+            <li><strong>Google Firebase 运营地区</strong>：崩溃与异常诊断数据可能由 Google Firebase 及其服务提供商在其运营地区处理</li>
+        </ul>
+        <p>不同国家和地区的数据保护法律可能有所不同。我们会依据适用的数据保护法律，采用 HTTPS/TLS 加密传输以及合理的技术和组织措施保护您的数据。当适用法律要求时，我们会在跨境传输前取得您的同意，或采用其他合法的数据传输机制。</p>
+
+        <h3>3.3 数据保留期限</h3>
+        <div class="table-scroll"><table>
+            <tr>
+                <th>数据类型</th>
+                <th>保留策略</th>
+            </tr>
+            <tr>
+                <td>植物照片</td>
+                <td>识别完成后保留，用于展示用户历史记录、植物记录、收藏和云端同步</td>
+            </tr>
+            <tr>
+                <td>识别结果</td>
+                <td>与照片和植物记录关联保留</td>
+            </tr>
+            <tr>
+                <td>地理位置</td>
+                <td>照片位置：在可用时与识别记录关联保留<br>地图重新居中的当前位置：<strong>仅在设备端实时使用，不作为路径记录存储</strong></td>
+            </tr>
+            <tr>
+                <td>账户信息</td>
+                <td>账户存续期间保留</td>
+            </tr>
+            <tr>
+                <td>运维日志</td>
+                <td>仅在稳定性监控、错误排查、安全和运维所需期间保留</td>
+            </tr>
+            <tr>
+                <td>Crashlytics 崩溃与诊断数据</td>
+                <td>Firebase Crashlytics 将崩溃堆栈、相关诊断数据及关联标识符保留 90 天，之后开始从在线系统和备份系统中移除</td>
+            </tr>
+        </table></div>
+
+        <h2>4. 账户删除与数据权利</h2>
+
+        <h3>4.1 您拥有的权利</h3>
+        <ul>
+            <li><strong>访问权</strong>：在应用内查看您的植物记录</li>
+            <li><strong>删除权</strong>：删除您的账户及关联数据</li>
+            <li><strong>导出权</strong>：您可以联系我们，请求访问或导出您的数据。本地缓存数据也可能根据您的 iOS 设置包含在设备备份中</li>
+        </ul>
+
+        <h3>4.2 账户删除流程</h3>
+        <p>在【账户管理】页面发起删除：</p>
+        <ol>
+            <li>三层确认弹窗防止误操作</li>
+            <li>身份二次验证（根据登录方式，可能需要密码或 Apple ID 验证）</li>
+            <li>应用数据软删除或解除身份关联</li>
+            <li>Supabase 用户身份删除</li>
+            <li>审计日志记录删除操作（用于安全审计）</li>
+            <li>本地数据清理</li>
+        </ol>
+        <p><strong>注意</strong>：删除后，您的识别记录将根据删除流程与用户身份解除关联或被移除。同时，本地数据也会被清理，以确保云端与本地存储保持一致。</p>
+
+        <h2>5. 第三方服务</h2>
+        <p>我们使用以下第三方服务：</p>
+        <div class="table-scroll"><table>
+            <tr>
+                <th>服务</th>
+                <th>用途</th>
+                <th>隐私政策</th>
+            </tr>
+            <tr>
+                <td><strong>Pl@ntNet</strong></td>
+                <td>植物识别及参考图片提供</td>
+                <td><a href="https://plantnet.org/en/privacy/" target="_blank">https://plantnet.org/en/privacy/</a></td>
+            </tr>
+            <tr>
+                <td><strong>Wikipedia</strong></td>
+                <td>植物知识信息（名称、描述等）</td>
+                <td><a href="https://foundation.wikimedia.org/wiki/Policy:Privacy_policy" target="_blank">https://foundation.wikimedia.org/wiki/Policy:Privacy_policy</a></td>
+            </tr>
+            <tr>
+                <td><strong>Mapbox Maps</strong></td>
+                <td>地图显示与位置标记</td>
+                <td><a href="https://www.mapbox.com/legal/privacy" target="_blank">https://www.mapbox.com/legal/privacy</a></td>
+            </tr>
+            <tr>
+                <td><strong>BigDataCloud</strong></td>
+                <td>地点显示的备用反向地理编码服务</td>
+                <td><a href="https://www.bigdatacloud.com/privacy" target="_blank">https://www.bigdatacloud.com/privacy</a></td>
+            </tr>
+            <tr>
+                <td><strong>Firebase Crashlytics</strong></td>
+                <td>崩溃、非致命异常和 App 稳定性诊断</td>
+                <td><a href="https://firebase.google.com/support/privacy" target="_blank">https://firebase.google.com/support/privacy</a></td>
+            </tr>
+            <tr>
+                <td><strong>Supabase</strong></td>
+                <td>用户认证和账户管理</td>
+                <td><a href="https://supabase.com/privacy" target="_blank">https://supabase.com/privacy</a></td>
+            </tr>
+            <tr>
+                <td><strong>七牛云</strong></td>
+                <td>植物记录图片存储</td>
+                <td><a href="https://www.qiniu.com/privacy" target="_blank">https://www.qiniu.com/privacy</a></td>
+            </tr>
+            <tr>
+                <td><strong>Sign in with Apple</strong></td>
+                <td>用户登录认证</td>
+                <td><a href="https://www.apple.com/legal/privacy/" target="_blank">https://www.apple.com/legal/privacy/</a></td>
+            </tr>
+            <tr>
+                <td><strong>Apple App Store</strong></td>
+                <td>应用内购买（订阅）处理</td>
+                <td><a href="https://www.apple.com/legal/privacy/" target="_blank">https://www.apple.com/legal/privacy/</a></td>
+            </tr>
+        </table></div>
+
+        <div class="highlight">
+            <strong>关于图片数据来源</strong>：应用内展示的植物参考图片可能来源于 Pl@ntNet 社区贡献，受 Creative Commons 等开源许可协议约束。这些图片<strong>仅用于应用内展示</strong>，不用于商业再分发。我们会在可用时于应用内提供来源归属及许可信息展示。
+        </div>
+
+        <p><strong>关于第三方识别服务</strong>：在植物识别过程中，您选择的图片可能会发送至 Pl@ntNet 进行处理。Pl@ntNet 会依据其自身隐私政策处理相关数据。</p>
+
+        <p><strong>关于第三方服务使用原则</strong>：我们不会使用任何第三方服务进行用户追踪、广告定向或用户画像分析。所有第三方服务仅用于实现应用的核心功能。</p>
+
+        <h2>6. 用户权利与权限控制</h2>
+
+        <h3>6.1 权限均为可选</h3>
+        <p>所有系统权限均为 <strong>可选</strong>，您可以在首次使用时选择允许或拒绝，也可以随时在 iOS 系统设置中更改：</p>
+        <div class="table-scroll"><table>
+            <tr>
+                <th>权限</th>
+                <th>用户拒绝后的影响</th>
+                <th>替代方案</th>
+            </tr>
+            <tr>
+                <td><strong>相机</strong></td>
+                <td>无法拍照识别</td>
+                <td>可从相册选择已有照片</td>
+            </tr>
+            <tr>
+                <td><strong>相册</strong></td>
+                <td>无法选择已有照片</td>
+                <td>可使用相机拍照</td>
+            </tr>
+            <tr>
+                <td><strong>位置（照片）</strong></td>
+                <td>照片可能不包含位置信息</td>
+                <td>正常识别；没有位置信息的照片不会生成对应地图标记</td>
+            </tr>
+            <tr>
+                <td><strong>位置（Trail）</strong></td>
+                <td>无法将地图重新定位到您的当前位置</td>
+                <td>Trail 地图和已有植物标记仍可使用</td>
+            </tr>
+        </table></div>
+
+        <h3>6.2 随时更改权限</h3>
+        <p><strong>设置路径</strong>：iOS 设置 → MyPlantBook → 权限管理</p>
+        <p>您可以随时开启或关闭任何权限，不会影响已保存的数据。部分功能还需要网络连接，用于上传照片、识别植物、同步云端数据或加载地图。</p>
+
+        <h2>7. 应用内购买</h2>
+        <p>本应用提供应用内订阅服务，由 <strong>Apple App Store</strong> 统一处理。我们不直接收集、存储或处理您的支付信息（如信用卡号、账单地址等）。所有订阅管理、付款处理及退款事宜均由 Apple 负责。</p>
+        <p>您可以在 iOS 设置 → Apple ID → 订阅 中查看、修改或取消您的订阅。</p>
+
+        <h2>8. 数据安全</h2>
+        <ul>
+            <li>所有数据传输使用 HTTPS/TLS 加密</li>
+            <li>用户密码由 Supabase 认证服务处理</li>
+            <li>后端 API 使用 JWT 认证</li>
+            <li>敏感操作（如删除账户）需要身份二次验证</li>
+        </ul>
+
+        <h2>9. 儿童隐私</h2>
+        <p>本应用不面向 13 岁以下儿童。我们不会故意收集儿童的个人信息。</p>
+
+        <h2>10. 政策更新</h2>
+        <p>我们可能会更新本隐私政策。重大变更将通过应用内通知、邮件或更新后的政策页面告知。</p>
+
+        <h2>11. 联系我们</h2>
+        <p>如您对本隐私政策有任何疑问，或希望行使您的数据权利，请通过以下方式联系我们：</p>
+        <ul>
+            <li><strong>邮箱</strong>：support@whoaha-studio.com</li>
+        </ul>
+
+        <h2>12. 权限说明</h2>
+        <p>应用可能会请求以下系统权限：</p>
+        <ul>
+            <li><strong>相机</strong>：拍摄植物照片进行识别</li>
+            <li><strong>照片库</strong>：选择已有照片进行识别</li>
+            <li><strong>位置</strong>：在可用时记录照片拍摄地点，并将 Trail 地图重新定位到您的当前位置（可选，可在系统设置中关闭）</li>
+        </ul>
+
+        <footer>
+            <p>本隐私政策适用于 iOS 应用「MyPlantBook」</p>
+            <p>最后更新：2026年10月19日</p>
+            <p><a href="support-info.html?lang=zh">帮助与支持</a></p>
+        </footer>
+    </article>
+    </main>
+</body>
+</html>
